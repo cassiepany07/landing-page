@@ -1,0 +1,158 @@
+/* === General Styles === */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+/* === Header === */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  transition: all 0.3s ease;
+}
+
+.navbar {
+  padding: 0.8rem 1rem;
+}
+
+.navbar-brand img {
+  height: 52px;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  color: #333;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link.active {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #dc3545;
+}
+
+.be-one-btn {
+  background-color: #dc3545;
+  color: #fff !important;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 6px 20px;
+  transition: all 0.3s ease;
+}
+
+.be-one-btn:hover {
+  background-color: #b02a37;
+}
+
+.announcement {
+    background-color: #ff5733; /* example color */
+    color: white;
+    padding: 20px;
+}
+
+.hero-section {
+  background: url('../img/hero.jpg') center center / cover no-repeat !important;
+  height: 100vh;
+  position: relative;
+  color: #fff;
+}
+
+
+
+
+.hero-section .overlay {
+  background-color: rgba(0, 0, 0, 0.45);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-logo {
+  height: 100px;
+}
+
+/* === Sections === */
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #dc3545;
+}
+
+/* === Campus Life Section === */
+.campus-life img {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.campus-life img:hover {
+  transform: scale(1.05);
+}
+
+/* === Back to Top Button === */
+#backToTop {
+  display: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  background-color: #dc3545;
+  color: white;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+  background-color: #b02a37;
+}
+
+
+footer {
+    background-color: #ff5733; /* same as announcement */
+    color: white; /* adjust if needed */
+    padding: 20px;
+    text-align: center;
+}
+
+.hed-bg {
+  position: relative;          /* div itself */
+  width: 100%;
+  height: 40vh;                /* maliit na lang */
+  margin-top: 0;               /* remove margin-top */
+  background-image: url('assets/img/college/posters/hedbacAll.jpg');
+  background-size: contain;
+  background-position: center top;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+
+  z-index: 0;                  /* siguradong nasa ilalim ng navbar */
+  pointer-events: none;        /* click-through para sa navbar */
+}
